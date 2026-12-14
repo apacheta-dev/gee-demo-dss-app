@@ -1,4 +1,4 @@
-<img width="1489" height="202" alt="logo-apacheta-pislm-wocat-gef" src="https://github.com/user-attachments/assets/2dd9cdff-41a4-48a8-9620-8715ba2944a2" />
+<img width="1197" height="335" alt="logo NEGRO Horizontal SinFondo" src="https://github.com/user-attachments/assets/45a333c6-2a24-4cf3-8bc7-cb2e18c61643" />
 
 # Land Degradation Neutrality Decision Support System (DSS) – DEMO for Haiti
 
