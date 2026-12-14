@@ -1,4 +1,4 @@
-<img width="1197" height="335" alt="logo NEGRO Horizontal SinFondo" src="https://github.com/user-attachments/assets/45a333c6-2a24-4cf3-8bc7-cb2e18c61643" />
+<img width="1829" height="155" alt="GEE_Apacheta" src="https://github.com/user-attachments/assets/f6ffe327-4d64-4f12-ab4b-9d0404584895" />
 
 # Land Degradation Neutrality Decision Support System (DSS) – DEMO for Haiti
 
